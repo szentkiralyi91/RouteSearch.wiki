@@ -26,7 +26,7 @@ Megjegyzés: A megvalósításban az futási idő lényeges csökkentése érdek
 A kiinduló településből veszünk minden lehetséges kivezető utat. Majd meghatározzuk az összes kivezető úthoz az összes kapcsolódó utat, és ezeknek a távolságát (légvonalban) a céltelepüléstől. A kapcsolódó utak közül azon haladunk tovább, amelyiknek a legkisebb ez a légvonalban mért távolsága. Ezt a lépést ismételve egyszer így biztosan eljutunk a célcsúcshoz.
 
 ## Nehézségek
-A fejlesztésben a nehézséget a shape fájlok (részben) rendezetlen és nem megfelelően kitöltött adatai adták. Az utakat nem lehetett egyértelműen beazonosítani, csak a hozzájuk tartozó alakzat (szakaszsorozat - WKT MULTILINESTRING) alapján. A adatszerkezetben a többi adat (referencia, kommentek) valahol ki volt töltve, valahol nem...
+A fejlesztésben a nehézséget a shape fájlok (részben) rendezetlen és nem megfelelően kitöltött adatai adták. Az utakat nem lehetett egyértelműen beazonosítani, csak a hozzájuk tartozó alakzat (szakaszsorozat - WKT MULTILINESTRING) alapján. Az adatszerkezetben a többi adat (referencia, kommentek) valahol ki volt töltve, valahol nem...
 Ezen kívül hiányzott adatstruktúra szinten a shape állományban egyértelmű megfeleltetés a települések és az utak között. 
 
 ## Tesztelés
