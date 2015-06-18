@@ -22,6 +22,7 @@ Többféle algoritmust megvizsgálva és kipróbálva a mostani megvalósítás 
 Az algoritmus működése a következő:
 Megjegyzés: A megvalósításban az futási idő lényeges csökkentése érdekében "útként" csak a főutakat vizsgáljuk (így is 11000+ db útról beszélünk az egész ország területén)
 
+
 A kiinduló településből veszünk minden lehetséges kivezető utat. Majd meghatározzuk az összes kivezető úthoz az összes kapcsolódó utat, és ezeknek a távolságát (légvonalban) a céltelepüléstől. A kapcsolódó utak közül azon haladunk tovább, amelyiknek a legkisebb ez a légvonalban mért távolsága. Ezt a lépést ismételve egyszer így biztosan eljutunk a célcsúcshoz.
 
 ## Nehézségek
